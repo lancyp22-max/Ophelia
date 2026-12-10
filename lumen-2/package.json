@@ -1,0 +1,14 @@
+{
+  "name": "lumen-si-2",
+  "version": "1.0.0-beta.1",
+  "private": true,
+  "type": "module",
+  "description": "Lumen 2 \u2014 Super Early Beta 1.0. Experimental local workspace and NumPy inference source.",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
