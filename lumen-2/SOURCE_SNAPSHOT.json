@@ -1,0 +1,123 @@
+{
+  "release": "Super Early Beta 1.0",
+  "version": "1.0.0-beta.1",
+  "date": "2026-12-09",
+  "scope": "App and inference source only. Original source hashes before portability edits; not a full training reproduction package.",
+  "files": [
+    {
+      "source": "lumen-2/src/braid-codec.mjs",
+      "destination": "src/braid-codec.mjs",
+      "sha256": "ab075a8e5399a7442eda2314bed6cb04c1cc159b248d11c80662519084e0e2f7"
+    },
+    {
+      "source": "lumen-2/src/braid.mjs",
+      "destination": "src/braid.mjs",
+      "sha256": "53cf7e5d39dbc0b70db79b31cb2b24efad4ec0d5eac47da8a8225c694a970957"
+    },
+    {
+      "source": "lumen-2/src/context-cycle.mjs",
+      "destination": "src/context-cycle.mjs",
+      "sha256": "241528504e04124092fff890e1ebfb7eb6f7b33a2e8f6e549d04b59da66c81a1"
+    },
+    {
+      "source": "lumen-2/src/context.mjs",
+      "destination": "src/context.mjs",
+      "sha256": "1c169fd0e55009833b5e2a9b1674ad97697fecd6017d8dfa0c2966cdc30695dc"
+    },
+    {
+      "source": "lumen-2/src/ecology-agent.mjs",
+      "destination": "src/ecology-agent.mjs",
+      "sha256": "7a010c9cd06e39394c387226fea0f3f1a34fa6937be65bb6c5c769bffbffc95c"
+    },
+    {
+      "source": "lumen-2/src/kernel.mjs",
+      "destination": "src/kernel.mjs",
+      "sha256": "514375e5b9b94a559cb7397c94fe9b9a7c9b0093666f83141f9d10ee9c0ff2e1"
+    },
+    {
+      "source": "lumen-2/src/mirror-array.mjs",
+      "destination": "src/mirror-array.mjs",
+      "sha256": "32af2c71f256af93d3a770b25a7661081aa4b930ea5b618d9080ec2f84ef7226"
+    },
+    {
+      "source": "lumen-2/src/server.mjs",
+      "destination": "src/server.mjs",
+      "sha256": "d869523aeb161cc0700666de60e2dd6aa6bf8000550a6bfbd073575d369e4255"
+    },
+    {
+      "source": "lumen-2/src/store.mjs",
+      "destination": "src/store.mjs",
+      "sha256": "8f296008e92a2e75de014a8627daad6766475154c743a18e6beefe3e9dba56e7"
+    },
+    {
+      "source": "lumen-2/public/app.js",
+      "destination": "public/app.js",
+      "sha256": "c60212ae98fdd3db9f5eeb570594cc1f954deff108f648c1886c211ad3edd21e"
+    },
+    {
+      "source": "lumen-2/public/index.html",
+      "destination": "public/index.html",
+      "sha256": "7a271fc82eda93205918cd0770fc2da938cdeaada984d5a52b80fad38edf424d"
+    },
+    {
+      "source": "lumen-2/public/style.css",
+      "destination": "public/style.css",
+      "sha256": "6c00ec33c60618f1d4636eb6ae5735cf8628faa19460bd126a106f6063749394"
+    },
+    {
+      "source": "lumen-2/package.json",
+      "destination": "package.json",
+      "sha256": "0dc29d8816be5b969b2984dda2cd08ff9df904ebca38cc039d72b2c65556dee7"
+    },
+    {
+      "source": "lumen-2/START-LUMEN-2.cmd",
+      "destination": "START-LUMEN-2.cmd",
+      "sha256": "111feb578b3a1676a3906db09e563b6d0521edf02d524ff0b1312df183d13ad6"
+    },
+    {
+      "source": "lumen-2/scripts/Launch-Lumen-2.ps1",
+      "destination": "scripts/Launch-Lumen-2.ps1",
+      "sha256": "db3296b54c9d61e3733519a718a9af3f12cf71b1a962ce1753afeefb9326693c"
+    },
+    {
+      "source": "lumen-2/research/infer_lumen2.py",
+      "destination": "research/infer_lumen2.py",
+      "sha256": "38aa824e6928d5b1ea9e4d5e68ea32a6f11e4c6347f4cff6b4dbc4e29af2bde3"
+    },
+    {
+      "source": "lumen-2/research/coherence_lab/coherence_numpy.py",
+      "destination": "research/coherence_lab/coherence_numpy.py",
+      "sha256": "41e6abc259f93cce477f0e352d10675cff8a4215270162d369df5ba4b381905a"
+    },
+    {
+      "source": "lumen-2/research/coherence_lab/mirror_canon.py",
+      "destination": "research/coherence_lab/mirror_canon.py",
+      "sha256": "ab85545e053b2a574828945c09922bf4b316e3db312e186a9b117652b7463083"
+    },
+    {
+      "source": "lumen-2/research/mirrorfield_lab/mirrorfield_numpy.py",
+      "destination": "research/mirrorfield_lab/mirrorfield_numpy.py",
+      "sha256": "a2ddf6cb16488e3d98e314810327990de539a406d4c60748feb2d9d3073ff568"
+    },
+    {
+      "source": "lumen-2/research/mirrorfield_lab/mirrorfield_cdma.py",
+      "destination": "research/mirrorfield_lab/mirrorfield_cdma.py",
+      "sha256": "556ccb6b2bc869ec1cfc33a1b301cccbca8c954c18088ded2c4689102b7faeb0"
+    },
+    {
+      "source": "lumen-2/research/scale_lab/scale_numpy.py",
+      "destination": "research/scale_lab/scale_numpy.py",
+      "sha256": "20c556eb136bbc9345009080eb290a5c5274a3200282cabe611468dad8b38822"
+    },
+    {
+      "source": "lumen-stage11-ecology-2026-11-29/stage11_ecology_numpy.py",
+      "destination": "research/runtime/stage11_ecology_numpy.py",
+      "sha256": "aa19eec783bab2e428ba78495d033c407d1ff9db235f66caddec1a161bfdb517"
+    },
+    {
+      "source": "lumen-stage10-flip-rearrange-2026-11-29/stage10_numpy.py",
+      "destination": "research/runtime/stage10_numpy.py",
+      "sha256": "874cc5298dfb35cab6d6ae33b98aca6a2053c4c9ef56e18c5ea994690b75dda5"
+    }
+  ]
+}

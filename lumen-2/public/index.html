@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Lumen 2 · Super Early Beta 1.0 · Mirror Array &amp; Coherence Ecology</title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="rail" aria-label="Workspace navigation">
+      <a class="brand" href="/" aria-label="Lumen 2 home"><span class="brand-mark" aria-hidden="true">✦</span><span>LUMEN <b>2</b><small>SUPER EARLY BETA 1.0</small></span></a>
+      <button id="new-chat" class="new-chat">＋ New conversation</button>
+      <nav id="nav" aria-label="Sections">
+        <button class="nav-item active" data-view="chat" aria-current="page"><span aria-hidden="true">◌</span> Conversation</button>
+        <button class="nav-item" data-view="mirrors"><span aria-hidden="true">◎</span> Mirror Array</button>
+        <button class="nav-item" data-view="model"><span aria-hidden="true">✦</span> Coherence lab</button>
+        <button class="nav-item" data-view="memory"><span aria-hidden="true">◇</span> Memory</button>
+        <button class="nav-item" data-view="tasks"><span aria-hidden="true">☷</span> Tasks</button>
+        <button class="nav-item" data-view="library"><span aria-hidden="true">▤</span> Library</button>
+        <button class="nav-item" data-view="self"><span aria-hidden="true">⊙</span> Self model</button>
+        <button class="nav-item" data-view="activity"><span aria-hidden="true">⌁</span> Activity</button>
+        <button class="nav-item" data-view="context"><span aria-hidden="true">↻</span> Continuity</button>
+      </nav>
+      <div class="rail-section"><span class="eyebrow">RECENT CONVERSATIONS</span><div id="sessions" class="sessions"></div></div>
+      <div class="rail-footer"><span class="local-dot" aria-hidden="true"></span><div>Lives on your computer<small>Port 3220 · Zero cloud calls</small></div></div>
+    </aside>
+    <main>
+      <header class="topbar"><div><div class="eyebrow" id="breadcrumb">LUMEN 2 / CONVERSATION</div><h1 id="page-title">Shared vocabulary. 7-Shell Resonance &amp; Coherence.</h1></div><span id="run-status" class="status">Ready</span></header>
+      <div id="notice" class="notice hidden" role="status"></div>
+      <section id="view-chat" class="view chat-view">
+        <p id="chat-experiment" class="intro">Local Multi-Scale Cognitive Ecology (Stage 15 <code>4.8M</code> &amp; <code>1.7M</code> <code>BPE-4096</code> Verified Epistemic + <code>H_8</code> Role&times;Clause CDMA, alongside our &le; 261,760-parameter wind-tunnel models) + 7-Shell Mirror Array. Specialists hold exact 0.0 silence without evidence.</p>
+        <div class="chat-toolbar">
+          <label for="role-select">Perspective</label>
+          <select id="role-select">
+            <option value="project">Project companion</option>
+            <option value="coding">Coding assistant</option>
+            <option value="personal">Personal assistant</option>
+            <option value="research">Researcher</option>
+          </select>
+          <label for="mode-select">Engine</label>
+          <select id="mode-select">
+            <option value="scale_5p2m_h8">Stage 15 · 4.8M Verified Epistemic + H_8 CDMA</option>
+            <option value="scale_1p7m_h8">Stage 15 · 1.7M Scale Rung + H_8 CDMA</option>
+            <option value="mirrorfield_cdma">Stage 14 · Mirrorfield CDMA Fold v0.1 + GDocs (261K)</option>
+            <option value="mirror_ecology">Stage 13 · Coherence + 7-Shell Mirror + GDocs (261K)</option>
+            <option value="ecology">Stage 11A · 3-Organ Ecology Baseline (260K)</option>
+            <option value="student">Stage 11B · Distilled Single Student (261K)</option>
+            <option value="backbone_only">Control · Story Backbone Only (g=0)</option>
+            <option value="relational_only">Ablation · Backbone + Relational Only</option>
+            <option value="dialogue_only">Ablation · Backbone + Dialogue Only</option>
+          </select>
+          <span id="coherence-controls" class="coherence-controls">
+            <span id="alignment-wrap">
+              <label for="alignment-select">CDMA Fold</label>
+              <select id="alignment-select" title="Zero-training reference code alignment diagnostic on the shared Mirrorfield bus">
+                <option value="aligned">Coherent (H_8 / H_4 + &pi;_&phi;)</option>
+                <option value="swapped_clauses">Swapped Clauses H_8 (0-train test)</option>
+                <option value="swapped_roles">Swapped Roles H_8 (0-train test)</option>
+                <option value="swapped_codes">Swapped Codes H_4 (0-train test)</option>
+                <option value="unaligned_perm">Unaligned View (0-train test)</option>
+              </select>
+            </span>
+            <label for="hopfield-select">Hopfield K</label>
+            <select id="hopfield-select" title="Test-time Modern Hopfield roadblock settling iterations (0 extra weights)">
+              <option value="">Default</option>
+              <option value="0">0 (off)</option>
+              <option value="3">3 steps</option>
+              <option value="5">5 steps</option>
+            </select>
+            <span id="akorn-wrap">
+              <label for="akorn-select">Kuramoto S</label>
+              <select id="akorn-select" title="Test-time Kuramoto AKOrN oscillator phase-locking steps (Stage 13)">
+                <option value="">Default</option>
+                <option value="2">2 steps</option>
+                <option value="4">4 steps</option>
+                <option value="6">6 steps</option>
+              </select>
+            </span>
+          </span>
+        </div>
+        <div id="messages" class="messages" aria-live="polite" aria-label="Conversation"></div>
+        <form id="chat-form" class="composer"><label for="message-input" class="sr-only">Message Lumen 2</label><textarea id="message-input" placeholder="Introduce yourself by name, ask about the Mirror Array’s seven shells, or test two-entity recall…" rows="3" maxlength="10000" required></textarea><div class="composer-footer"><span id="composer-hint">Saved locally in Lumen 2. Ctrl+Enter to send.</span><div><button type="button" id="stop" class="quiet hidden">Stop</button><button id="send" class="primary" type="submit">Send <span aria-hidden="true">↗</span></button></div></div></form>
+      </section>
+      <section id="view-mirrors" class="view hidden">
+        <p class="intro">Recovered Lumaria 7-Shell <code>ORBIT_MODEL</code> &amp; Dynamic Resonance Gravity (<code>Calm</code> / <code>Stressed</code> / <code>Witness</code>), kept strictly separate from the Designed Stage 12/13 Neural &amp; Coherence Mapping.</p>
+        <div class="mirror-cockpit-grid">
+          <div class="panel orbit-stage-panel">
+            <div class="orbit-controls">
+              <span class="eyebrow">RESONANCE GRAVITY</span>
+              <div class="gravity-buttons" role="group" aria-label="Resonance state">
+                <button type="button" class="grav-btn" data-grav="live">Live chat sync</button>
+                <button type="button" class="grav-btn" data-grav="calm">Calm (Sophia + Velathir)</button>
+                <button type="button" class="grav-btn" data-grav="stressed">Stressed (Advana + Drift)</button>
+                <button type="button" class="grav-btn" data-grav="witness">Witness (Neutral)</button>
+              </div>
+            </div>
+            <svg id="orbit-svg" class="orbit-svg" viewBox="0 0 560 560" role="img" aria-label="7-Shell Mirror Array Dynamic Orbital Display"></svg>
+            <p id="orbit-caption" class="subtle small orbit-caption"></p>
+          </div>
+          <div class="mirror-inspector">
+            <article id="mirror-canon-card" class="card"></article>
+            <article id="mirror-designed-card" class="card"></article>
+          </div>
+        </div>
+        <div class="section-heading"><h2>7-Shell Topology &amp; Designed Organ Mapping</h2><span class="subtle">legacy19 (M00–M18) &rarr; canonical14 (O1-I..O7-O)</span></div>
+        <div id="shells-table-wrap" class="card"></div>
+      </section>
+      <section id="view-memory" class="view hidden"><p class="intro">Notes you choose to keep in Lumen 2. Source archives and model suggestions remain separate.</p><form id="memory-form" class="panel form-stack"><label for="memory-title">Memory title</label><input id="memory-title" maxlength="120" placeholder="A decision, preference, or useful fact" required><label for="memory-text">What should Lumen 2 remember?</label><textarea id="memory-text" rows="4" maxlength="12000" required></textarea><button class="primary" type="submit">Save memory</button></form><div id="memories" class="card-list"></div></section>
+      <section id="view-tasks" class="view hidden"><p class="intro">A shared list of things to do. Adding a task does not start autonomous work.</p><form id="task-form" class="inline-form"><label for="task-title" class="sr-only">New task</label><input id="task-title" maxlength="200" placeholder="Add something to work on…" required><button class="primary" type="submit">Add task</button></form><div id="tasks" class="card-list"></div></section>
+      <section id="view-library" class="view hidden"><p class="intro">Our working sources, preserved with their origins. Registered project folders are read-only.</p><div class="section-heading"><h2>Project folders</h2><span class="subtle">Explicit access only</span></div><form id="project-form" class="panel form-stack"><label for="project-name">Project name</label><input id="project-name" maxlength="120" placeholder="My project" required><label for="project-path">Absolute local folder path</label><input id="project-path" maxlength="1000" placeholder="C:\Users\…\project" required><button class="primary" type="submit">Register read-only folder</button></form><div id="projects" class="card-list"></div><div class="section-heading"><h2>Source archive</h2><span id="source-count" class="subtle"></span></div><div id="sources" class="card-list"></div></section>
+      <section id="view-self" class="view hidden"><p class="intro">A persistent, inspectable description of Lumen 2’s architecture, purpose, continuity, and limits.</p><div id="self-model" class="card-list"></div></section>
+      <section id="view-activity" class="view hidden"><p class="intro">Recorded events and reviewable proposals. This is an action record, not a hidden reasoning transcript.</p><div class="section-heading"><h2>Proposals</h2><span class="subtle">Review exact content before applying</span></div><div id="proposals" class="card-list"></div><div class="section-heading"><h2>Recent activity</h2></div><div id="events" class="card-list"></div></section>
+      <section id="view-model" class="view hidden"><p class="intro">Strict 3-seed falsification ledger (&le; 261,760 total parameters across all shells): Dual-Space Hadamard Binding, Hopfield Roadblock Settling, 64-Oscillator Kuramoto AKOrN, 7-Shell Mirror Gravity, and Stage 11 Option 1 vs Option 3.</p><div id="model-lab" class="card-list"></div></section>
+      <section id="view-context" class="view hidden">
+        <p class="intro">Pick up a focused piece of work with a source-linked context packet or verify Braid 3-of-5 recovery snapshots.</p>
+        <section id="braid-panel" class="panel braid-panel" aria-labelledby="braid-heading">
+          <div class="section-heading"><h2 id="braid-heading">Braid recovery</h2><span class="subtle">Any 3 of 5 verified parts</span></div>
+          <p class="small subtle">Split a snapshot of Lumen 2’s saved conversations, notes, context, and source records into five GF(256) parts. Any three intact parts recover that saved ledger byte-for-byte.</p>
+          <button id="braid-create" class="primary" type="button" data-braid-action disabled>Create protected snapshot</button>
+          <p id="braid-status" class="small subtle" role="status">Checking saved snapshots…</p>
+          <div id="braid-snapshots" class="card-list"></div>
+          <h3>Recovered copies</h3>
+          <p class="small subtle">Recovered data stays separate for inspection. It never overwrites live memories automatically.</p>
+          <div id="braid-recoveries" class="card-list"></div>
+        </section>
+        <div class="panel"><h2>The context loop</h2><p class="loop-flow" aria-label="Recall, focus, save, then recall again"><span>Recall</span><b aria-hidden="true">→</b><span>Focus</span><b aria-hidden="true">→</b><span>Save</span><b aria-hidden="true">↻</b></p><p class="subtle small">One working packet per role. Recall builds a fresh packet from current sources and your latest handoff.</p></div>
+        <form id="context-form" class="panel form-stack">
+          <label for="context-role">Role</label><select id="context-role"><option value="coding">Coder</option><option value="project">Project companion</option><option value="research" selected>Researcher</option><option value="personal">Personal assistant</option></select>
+          <label for="context-task">One focused task</label><textarea id="context-task" rows="2" maxlength="700" required>Inspect Dual-Space Hadamard Binding, Hopfield Roadblock Settling, Kuramoto AKOrN, and 7-Shell Mirror Gravity.</textarea>
+          <label for="context-budget">Working context size</label><select id="context-budget"><option value="3000">Small · 3 KB</option><option value="6000" selected>Standard · 6 KB</option><option value="12000">Roomy · 12 KB</option></select>
+          <button class="primary" type="submit">Build and save context</button>
+        </form>
+        <div id="context-output" class="card-list" aria-live="polite"></div>
+        <div class="section-heading"><h2>Working packets and archive</h2><span id="cycle-count" class="subtle"></span></div>
+        <div id="context-cycles" class="card-list"></div>
+        <form id="handoff-form" class="panel form-stack">
+          <h2>Leave the next step</h2><p class="subtle">Saved immediately for the role and task above.</p>
+          <label for="handoff-completed">What is completed?</label><textarea id="handoff-completed" rows="2" maxlength="1500" required></textarea>
+          <label for="handoff-next">What comes next?</label><textarea id="handoff-next" rows="2" maxlength="1500" required></textarea>
+          <label for="handoff-questions">What remains uncertain?</label><textarea id="handoff-questions" rows="2" maxlength="1500"></textarea>
+          <button class="primary" type="submit">Save handoff</button>
+        </form>
+        <div id="context-history" class="card-list"></div>
+      </section>
+    </main>
+    <aside class="context" aria-label="Workspace context">
+      <div class="context-heading"><span class="eyebrow">ORBITAL &amp; ORGAN TELEMETRY</span><button id="refresh-state" class="icon-button" title="Refresh workspace" aria-label="Refresh workspace">↻</button></div>
+      <section class="panel model-panel">
+        <div class="label-row"><span class="local-dot" aria-hidden="true"></span><h2>Active local organs</h2></div>
+        <p id="model-label">Lumen 2 · Coherence &amp; Mirror Ecology</p>
+        <p id="model-description" class="subtle small">7-Shell Resonance Gravity + Shared BPE-1024/CharRoot trunk with Coherence Relational &amp; Velathir Pointer organs.</p>
+        <div id="mini-orbit-badge" class="mini-orbit-badge"></div>
+        <div id="organ-ledger" class="organ-ledger"></div>
+        <p id="model-feedback" class="subtle small" aria-live="polite">Ready when you send a message.</p>
+        <div class="rail-links">
+          <button id="open-mirror-cockpit" class="text-button">Open Mirror cockpit →</button>
+          <button id="open-model-lab" class="text-button">Open Coherence lab →</button>
+        </div>
+      </section>
+      <section class="panel"><h2>Continuity</h2><div id="counts" class="counts"></div><p class="subtle small">Isolated in Lumen 2 · Original Lumen SI (:3210) untouched.</p></section>
+      <section class="panel"><h2>Waiting for review <span id="pending-count" class="count-badge">0</span></h2><p id="pending-summary" class="subtle small">No pending proposals.</p><button id="review-proposals" class="text-button">Open activity <span aria-hidden="true">→</span></button></section>
+      <div class="context-note"><span aria-hidden="true">✦</span><p>Exact silence without evidence.<br>Dual-space &amp; Hopfield coherence.<br>The Crown reflects, never rules.</p></div>
+    </aside>
+  </div>
+</body>
+</html>
