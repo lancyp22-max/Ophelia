@@ -1,0 +1,23 @@
+{
+  "stage": "public-stage11-beta",
+  "student": {
+    "filename": "lumen2_distilled_student.npz",
+    "sha256": "0d315d8b7b0a2dc65354e1f2757f178e3e976b769ddf967f28ca4c52571bc3f9",
+    "step": 2000,
+    "parameters": 260843
+  },
+  "ecology": {
+    "filename": "lumen2_organ_ecology.npz",
+    "sha256": "1e7884fa04bf50c307f2ec56ae260ccb999510bfdac42a831ad1a39f04f17273",
+    "step": 2000,
+    "parameters": 260310,
+    "ledger": {
+      "sharedVocab": 146136,
+      "storyBackbone": 86405,
+      "vocabPlusBackbone": 232541,
+      "relationalSpecialist": 11983,
+      "dialogueSpecialist": 15786,
+      "totalParameters": 260310
+    }
+  }
+}

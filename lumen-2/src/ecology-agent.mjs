@@ -7,7 +7,7 @@ import { bounded, newRun } from './kernel.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SCRIPT = path.join(ROOT, 'research', 'infer_lumen2.py');
-const DEFAULT_MANIFEST = path.join(ROOT, 'research', 'checkpoints', 'manifest.json');
+const DEFAULT_MANIFEST = path.join(ROOT, 'models', 'manifest.json');
 const PYTHON = process.env.LUMEN2_PYTHON || path.join(ROOT, '.venv', process.platform === 'win32' ? 'Scripts/python.exe' : 'bin/python');
 
 export const NATIVE_CONTEXT_BYTES = 3072;

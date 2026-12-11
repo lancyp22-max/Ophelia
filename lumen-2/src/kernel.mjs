@@ -20,7 +20,7 @@ export const SELF = {
 
 export function seed(store, sources) {
   if (!store.get('config', 'self')) store.put('config', { id: 'self', ...SELF });
-  if (!store.get('config', 'settings')) store.put('config', { id: 'settings', model: null, ecologyMode: 'scale_5p2m_h8' });
+  if (!store.get('config', 'settings')) store.put('config', { id: 'settings', model: null, ecologyMode: 'ecology' });
   for (const sourcePath of sources) {
     if (!fs.existsSync(sourcePath)) continue;
     const id = hash(sourcePath);

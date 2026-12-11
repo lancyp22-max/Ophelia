@@ -6,6 +6,34 @@ import path from 'node:path';
 import { createApp } from '../src/server.mjs';
 import { encodeFragments, decodeFragments } from '../src/braid-codec.mjs';
 
+
+test('bundled weights reply through HTTP and save their output', { skip: !process.env.LUMEN2_PYTHON }, async () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'lumen2-chat-'));
+  const app = createApp({ dataDir: dir, agentOptions: {
+    pythonPath: process.env.LUMEN2_PYTHON,
+
+  } });
+  try {
+    await new Promise(resolve => app.server.listen(0, '127.0.0.1', resolve));
+    const base = `http://127.0.0.1:${app.server.address().port}`;
+    const state = await (await fetch(`${base}/api/state`)).json();
+    assert.equal(state.chat.available, true);
+    assert.equal(state.settings.ecologyMode, 'ecology');
+    const response = await fetch(`${base}/api/chat`, {
+      method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Lumen-Token': state.csrf },
+      body: JSON.stringify({ message: 'Hello, my name is Robin.' }),
+    });
+    const result = await response.json();
+    assert.equal(response.status, 200, JSON.stringify(result));
+    assert.ok(result.message.content.trim().length > 0);
+    assert.equal(result.message.generation.ecologyMode, 'ecology');
+    assert.ok(app.store.list('messages').some(m => m.content === result.message.content));
+  } finally {
+    await app.close();
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+});
+
 test('fresh source-only workspace opens, rejects unauthorized writes, and retains notes', async () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'lumen2-beta-'));
   const options = { dataDir: dir, agentOptions: { pythonPath: path.join(dir, 'absent-python'), manifestPath: path.join(dir, 'absent-manifest.json') } };

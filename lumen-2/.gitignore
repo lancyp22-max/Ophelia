@@ -8,6 +8,8 @@ node_modules/
 __pycache__/
 *.pyc
 *.npz
+!models/lumen2_organ_ecology.npz
+!models/lumen2_distilled_student.npz
 *.npy
 *.pt
 *.pth

@@ -1,0 +1,29 @@
+{
+  "sourcePinsMatch": {
+    "protocol_stage11.json": true,
+    "stage11_data.py": true,
+    "stage11_ecology_models.py": true,
+    "stage11_ecology_numpy.py": true,
+    "test_stage11_gates.py": true,
+    "run_stage11_benchmark.py": true
+  },
+  "publicTrainingCorpusHash": "e6e728c3275667b39fdfbd400b43255781e07e3f1632c50cc5b6e763ea236ff5",
+  "publicStoryCount": 20000,
+  "tokenizerRebuiltExactly": true,
+  "trainingCacheDecodedExactly": true,
+  "recordedTrainingStreamReproduced": true,
+  "trainingStreamSha256": "274757afd0a832fd5b37653b80c06e9c236f90de9a730139b51f6e11ef32c30b",
+  "checkpoints": {
+    "ecology": {
+      "sha256": "1e7884fa04bf50c307f2ec56ae260ccb999510bfdac42a831ad1a39f04f17273",
+      "bytes": 1608829,
+      "parameters": 260310
+    },
+    "student": {
+      "sha256": "0d315d8b7b0a2dc65354e1f2757f178e3e976b769ddf967f28ca4c52571bc3f9",
+      "bytes": 1594298,
+      "parameters": 260843
+    }
+  },
+  "caveat": "Provenance/source/artifact checks; not a fresh retraining or a proof against all extraction. Public training text may be memorized. No private corpus in the inspected Stage 11 training path."
+}
